@@ -1,5 +1,7 @@
 # ⚡ AI-Powered Energy Consumption Forecasting System
 
+> 🚀 Interactive ML system for real-time energy forecasting with dashboard visualization
+
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![Machine Learning](https://img.shields.io/badge/ML-RandomForest-green)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
@@ -163,6 +165,21 @@ python main.py
 | future.png | Next 24-hour forecast     |
 
 ---
+## 🌐 Streamlit Dashboard
+
+Interactive dashboard with:
+- Data upload
+- Model training
+- Performance metrics
+- Future forecasting
+- Downloadable results
+
+Run using:
+streamlit run app.py
+
+## 🎥 Demo
+
+![Dashboard](images/streamlit_dashboard.png)
 
 ## 🧠 Key Learnings
 
